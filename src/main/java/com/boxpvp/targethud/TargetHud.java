@@ -53,8 +53,8 @@ public class TargetHud implements ClientModInitializer {
         // Nada de informacao atraves de parede ou de jogador invisivel
         if (alvo.isInvisible() || !mc.player.hasLineOfSight(alvo)) return;
 
-        int x = g.guiWidth() / 2 + DESLOC_X;
-        int y = g.guiHeight() / 2 + DESLOC_Y;
+        int x = 4;
+        int y = 20;
 
         // Fundo com cantos arredondados
         g.fill(x + 2, y, x + LARGURA - 2, y + ALTURA, 0xA0101014);
