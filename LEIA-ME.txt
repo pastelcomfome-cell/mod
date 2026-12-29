@@ -1,0 +1,14 @@
+TARGET HUD CLEAN - Minecraft Java 1.21.11 (Fabric)
+
+GERAR O .jar PELO GITHUB (sem instalar nada para compilar)
+1. Crie uma conta em github.com e um repositorio novo.
+2. Extraia este zip e envie o conteudo da pasta targethud (Add file > Upload files).
+3. Confira se existe .github/workflows/build.yml no repositorio. Se nao existir
+   (pasta oculta), use Add file > Create new file, digite esse caminho e cole o conteudo.
+4. Abra a aba Actions, espere o "build" ficar verde e baixe o artefato "targethud".
+
+INSTALAR
+1. Instale o Fabric Loader para 1.21.11 (fabricmc.net/use).
+2. Coloque na pasta mods: o targethud-1.0.0.jar e o Fabric API para 1.21.11.
+
+Se o build der erro, copie a mensagem vermelha e mande para o Claude.

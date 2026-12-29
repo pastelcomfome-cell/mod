@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "targethud",
+  "version": "${version}",
+  "name": "Target HUD Clean",
+  "description": "Mostra vida e armadura do jogador que voce acertou.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.boxpvp.targethud.TargetHud"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
